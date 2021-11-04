@@ -1,0 +1,4 @@
+Modelul publică/abonează oferă o alternativă la arhitectura tradițională client-server. În modelul client-server, un client comunică direct cu un punct final. Modelul publică/abonează decuplează clientul care trimite un mesaj (editorul) de la client sau clienții care primesc mesajele (abonați). Editorii și abonații nu se contactează niciodată în mod direct. De fapt, ei nici măcar nu sunt conștienți de existența celuilalt. Legătura dintre ele este gestionată de o a treia componentă (brokerul). Sarcina brokerului este să filtreze toate mesajele primite și să le distribuie corect abonaților.
+
+Modelul publică/abonează este mai scalabil decât abordarea tradițională client-server. Acest lucru se datorează faptului că operațiunile pe broker pot fi executate in paralel, iar mesajele pot fi procesate într-un mod bazat pe evenimente. Memorarea în cache a mesajelor și rutarea inteligentă a mesajelor sunt adesea factori decisivi pentru îmbunătățirea scalabilității.
+
