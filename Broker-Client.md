@@ -1,1 +1,6 @@
-# sal
+# Client
+Când vorbim despre un client, aproape întotdeauna ne referim la un client MQTT. Atât editorii, cât și abonații sunt clienți MQTT. Rolurile de editor și abonat se referă dacă clientul publică în prezent mesaje sau s-a abonat pentru a primi mesaje (funcționalitatea de publicare și abonare poate fi implementată și în același client MQTT). Un client MQTT este orice dispozitiv (de la un microcontroler până la un server cu drepturi depline) care rulează o bibliotecă MQTT și se conectează la un broker MQTT printr-o rețea.
+
+# Broker
+De partea cealaltă a clientului MQTT este brokerul MQTT. Brokerul se află în centrul oricărui protocol de publicare/abonare. În funcție de implementare, un broker poate gestiona până la milioane de clienți MQTT conectați simultan. Brokerul este responsabil pentru primirea tuturor mesajelor, filtrarea mesajelor, să determine cine este abonat la fiecare mesaj și trimiterea mesajului acestor clienți abonați. 
+O altă responsabilitate a brokerului este autentificarea și autorizarea clienților. De obicei, brokerul este scalabil, ceea ce facilitează autentificarea personalizată, autorizarea și integrarea în sistemele backend.
