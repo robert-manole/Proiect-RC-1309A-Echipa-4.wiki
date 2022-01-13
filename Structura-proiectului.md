@@ -18,4 +18,12 @@ Odata ce conectarea s-a realizat cu succes
 
 ![](https://user-images.githubusercontent.com/92849369/149316956-76fd397b-1ed0-4cad-ad4b-e15737b94cc3.png)
 ![](https://user-images.githubusercontent.com/92849369/149316960-77299c03-19c2-4c74-8f07-68191684c064.png)
+
 # Packets
+Scopul clasei Packets este de a compune pachetele necesare operatiilor din clasa Client, la nivelul acesteia realizandu-se parsari diferite pentru fiecare pachet. Pachetele sunt de urmatoarele tipuri: Connect, Publish, Subscribe, Unsubscribe, Disconnect, PingReq.
+Fiecare pachet este format din Fixed Header, Variable Header si Payload. Cele mai semnificative pachete sunt cele de Connect si Publish.
+Pachetul Connect are in componenta Payload-ului mecanismul LastWill, dar si datele de logare ale clientului, iar in zona Variable Header-ului se seteaza KeepAlive-ul necesar pentru operatia de PingReq.
+
+Pachetul Publish contine mesajul care urmeaza sa fie primit de clientii abonati la topicul aferent, dar si nivelurile QoS ale acelui mesaj. In functie de lungimea pachetului codificare difera prin numarul de bytes necesari. In cazul in care lungimea este mai mare de 127 si mai mica decat 16383 trebuie adaugat un byte in plus pentru reprezentarea acesteia.
+
+
