@@ -9,7 +9,10 @@ Structura proiectului are la baza clasele Client si GUI, acestea utilizand restu
 Realizeaza toate operatiile elementare ale unui client MQTT(Connect, Publish, Subscribe, Unsubscribe, PingReq, Disconnect). Aceste operatii utilizeaza structuri de pachete descrise in clasa Packets. Pe langa operatiile efective de trimis si primit pachete, clasa Client comunica cu interfata cu scopul de a putea vizualiza date precum topicurile la care acesta s-a abonat si mesajele de la acestea. De asemenea aici s-a implementat si mecanismul Keep Alive ce presupune trimiterea unui PingReq catre server in cazul in care serverul nu a receptionat niciun pachet de la client intr-un interval specificat de KeepAlive (ex: 60s) 
 
 # GUI
-In aceasta clasa se regasesc toate elementele interfetei si operatiile de comunicare cu clasa client. 
-![](https://user-images.githubusercontent.com/92849369/149315688-330bc663-5614-4cfd-8ee1-75829d2dd6d5.png)
+In aceasta clasa se regasesc toate elementele interfetei si operatiile de comunicare cu clasa client. Pentru realizarea interfetei s-a utilizat modulul tkinter.
 
+Primul frame afisat la o prima rulare a aplicatiei este cel de login care realizeaza conexiunea dintre client si server.
+![](https://user-images.githubusercontent.com/92849369/149315688-330bc663-5614-4cfd-8ee1-75829d2dd6d5.png)
+![](https://user-images.githubusercontent.com/92849369/149316956-76fd397b-1ed0-4cad-ad4b-e15737b94cc3.png)
+![](https://user-images.githubusercontent.com/92849369/149316960-77299c03-19c2-4c74-8f07-68191684c064.png)
 # Packets
