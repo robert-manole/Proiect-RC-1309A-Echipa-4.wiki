@@ -13,6 +13,9 @@ In aceasta clasa se regasesc toate elementele interfetei si operatiile de comuni
 
 Primul frame afisat la o prima rulare a aplicatiei este cel de login care realizeaza conexiunea dintre client si server.
 ![](https://user-images.githubusercontent.com/92849369/149315688-330bc663-5614-4cfd-8ee1-75829d2dd6d5.png)
+
+Odata ce conectarea s-a realizat cu succes 
+
 ![](https://user-images.githubusercontent.com/92849369/149316956-76fd397b-1ed0-4cad-ad4b-e15737b94cc3.png)
 ![](https://user-images.githubusercontent.com/92849369/149316960-77299c03-19c2-4c74-8f07-68191684c064.png)
 # Packets
